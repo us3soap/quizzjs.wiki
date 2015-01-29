@@ -38,4 +38,4 @@ This is yet another QR Code generator.
 
 > https://www.npmjs.com/package/qr-image
 
- npm install --save qr-image
+     npm install --save qr-image
