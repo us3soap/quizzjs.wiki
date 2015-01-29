@@ -1,14 +1,14 @@
 **Réunion 29-01-2015**
 
 Présents :
-C. Rousseau
-E. hidalgo
-M. Andre
-K. Valette
-S. Normand
-P. Soulaneix
-D. Cholez
-P. Fourré
+* C. Rousseau
+* E. Hidalgo
+* M. Andre
+* K. Valette
+* S. Normand
+* P. Soulaneix
+* D. Cholez
+* P. Fourré
 
 Vues télé:
 * accueil
