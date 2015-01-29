@@ -28,3 +28,14 @@ Async is a utility module which provides straight-forward, powerful functions fo
 > https://github.com/caolan/async
 
 Although originally designed for use with Node.js and installable via npm install async, it can also be used directly in the browser.
+
+    npm install async
+
+## QRimage
+
+QR Code generator (png, svg, pdf, eps)
+This is yet another QR Code generator.
+
+> https://www.npmjs.com/package/qr-image
+
+ npm install --save qr-image
