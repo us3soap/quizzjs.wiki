@@ -27,4 +27,4 @@ Cas d'utilisations : https://drive.google.com/file/d/0B-vN5kL7Kb4eMTBFOTI3Q0U2SF
 Liste des IHM : https://drive.google.com/file/d/0B-vN5kL7Kb4eQmc5blYwQnZINjg/view?usp=sharing
 Diagramme de séquence : https://drive.google.com/file/d/0B-vN5kL7Kb4eTGZzUXYtOGZ6LWc/view?usp=sharing
 
-
+Méthode de Conception utilisée : http://byatoo.com/la-rache/index.php?p=page&name=presentation&id=2
