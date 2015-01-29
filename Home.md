@@ -10,12 +10,12 @@ P. Soulaneix
 D. Cholez
 P. Fourré
 
-*Vues télé:
--accueil
--salle d'attente
--question
--réponse
--scores
+Vues télé:
+accueil
+salle d'attente
+question
+réponse
+scores
 
 Vues smartphone:
 compteur / inscription
